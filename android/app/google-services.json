@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "605889596338",
+    "firebase_url": "https://movie-roulette-142d1-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "movie-roulette-142d1",
+    "storage_bucket": "movie-roulette-142d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605889596338:android:ae5a5c8d25a411b9c232ab",
+        "android_client_info": {
+          "package_name": "com.example.movie_roulette"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2vwfd6sHGYTKO2q3zO4CP9iIcMpEcvFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
